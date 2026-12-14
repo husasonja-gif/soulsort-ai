@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Fraunces, Geist, Geist_Mono, Manrope } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,33 +15,41 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const appUrl = process.env.NEXT_PUBLIC_APP_URL || "https://soulsortai.com";
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+});
+
+const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"] });
+
+const title = `${site.name} | Executive coaching and team workshops on power at work`;
+const description =
+  "Executive coaching and team workshops on corporate power dynamics, by Sonja Sefrin (MA Psychology). For leaders and teams in Amsterdam and online.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(appUrl),
+  metadataBase: new URL(site.url),
   title: {
-    default: "SoulSort PORTAL — Hype & onboarding for high-trust spaces",
-    template: "%s | SoulSort PORTAL",
+    default: title,
+    template: `%s | ${site.name}`,
   },
-  description:
-    "The world's first hype-and-onboarding tool for high-trust spaces. Attendees arrive prepared; organizers get anonymous crowd insight — never individual answers.",
+  description,
   alternates: {
-    canonical: appUrl,
+    canonical: "/",
   },
   openGraph: {
-    title: "SoulSort PORTAL — Hype & onboarding for high-trust spaces",
-    description:
-      "Behavioural onboarding for high-trust spaces. Anonymous play, aggregate crowd reads, API-ready for your RSVP flow.",
+    title,
+    description,
     type: "website",
-    url: appUrl,
-    siteName: "SoulSort",
+    url: site.url,
+    siteName: site.name,
     locale: "en_GB",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "SoulSort PORTAL",
-    description:
-      "The world's first hype-and-onboarding tool for high-trust spaces.",
+    card: "summary",
+    title,
+    description,
   },
   robots: {
     index: true,
@@ -56,7 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable} ${manrope.variable} antialiased`}
       >
         <ThemeProvider>{children}</ThemeProvider>
         <Analytics />

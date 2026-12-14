@@ -13,11 +13,52 @@
   --panel: #0c0c12;
 }
 
+/* Executive coaching site: ink and bone, with blush, Hague blue and oxblood accents. */
+@theme {
+  --color-ink: #0b0b0d;
+  --color-coal: #17171b;
+  --color-bone: #f7f1ea;
+  --color-paper: #fffcf8;
+  --color-blush: #ead0c5;
+  --color-hague: #2c4552;
+  --color-oxblood: #6d1a26;
+  --color-stone: #7d7870;
+  --font-display: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  --font-body: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+.site {
+  background: var(--color-bone);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.site h1,
+.site h2,
+.site h3,
+.site .font-display {
+  font-family: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  font-optical-sizing: auto;
+}
+
+.site :focus-visible {
+  outline: 2px solid var(--color-oxblood);
+  outline-offset: 3px;
+}
+
+.site ::selection {
+  background: var(--color-blush);
+  color: var(--color-ink);
 }
 
 html {

@@ -1,35 +1,20 @@
 import type { MetadataRoute } from "next";
-import { blogPosts } from "@/lib/blogPosts";
-
-const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://soulsortai.com";
+import { site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const posts = blogPosts.map((post) => ({
-    url: `${baseUrl}/blog/${post.id}`,
-    lastModified: new Date(post.date),
+  const lastModified = new Date("2026-12-14T00:00:00.000Z");
+  const entry = (path: string, priority: number) => ({
+    url: `${site.url}${path}`,
+    lastModified,
     changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
-
+    priority,
+  });
   return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/privacy`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.5,
-    },
-    ...posts,
+    entry("/", 1),
+    entry("/workshops", 0.9),
+    entry("/executive-coaching", 0.9),
+    entry("/about", 0.8),
+    entry("/contact", 0.7),
+    entry("/privacy", 0.2),
   ];
 }

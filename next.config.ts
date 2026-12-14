@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
-const PORTAL_URL =
-  process.env.PORTAL_URL ?? "https://soulsort-portal.vercel.app";
-const EDGE_URL =
-  process.env.EDGE_URL ?? "https://soulsort-edge.vercel.app";
+const PORTAL_URL = process.env.PORTAL_URL ?? "https://soulsort-portal.vercel.app";
+const EDGE_URL = process.env.EDGE_URL ?? "https://soulsort-edge.vercel.app";
 
 const nextConfig: NextConfig = {
   experimental: {
@@ -11,7 +9,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     const home = "/";
-    const datingRoutes = [
+    const legacy = [
       "/login",
       "/onboarding",
       "/dashboard",
@@ -22,45 +20,34 @@ const nextConfig: NextConfig = {
       "/bmnl/assessment",
       "/bmnl/dashboard",
       "/bmnl/organizer",
+      "/blog",
+      "/analytics",
+      "/admin",
+      "/admin/waitlist-export",
     ];
     return [
-      ...datingRoutes.map((source) => ({
+      ...legacy.map((source) => ({
         source,
         destination: home,
         permanent: true,
       })),
-      {
-        source: "/r/:path*",
-        destination: home,
-        permanent: true,
-      },
-      {
-        source: "/bmnl/organizer/:path*",
-        destination: home,
-        permanent: true,
-      },
-      {
-        source: "/blog/ai-dating-apps-women-queers-product",
-        destination: "/blog",
-        permanent: true,
-      },
+      { source: "/r/:path*", destination: home, permanent: true },
+      { source: "/bmnl/:path*", destination: home, permanent: true },
+      { source: "/blog/:path*", destination: home, permanent: true },
+      { source: "/admin/:path*", destination: home, permanent: true },
+      { source: "/analytics/:path*", destination: home, permanent: true },
     ];
   },
   async rewrites() {
+    // Keep product apps reachable on their paths while the marketing site is the homepage.
     return {
       beforeFiles: [
         { source: "/portal", destination: `${PORTAL_URL}/portal` },
         { source: "/portal/", destination: `${PORTAL_URL}/portal/` },
-        {
-          source: "/portal/:path*",
-          destination: `${PORTAL_URL}/portal/:path*`,
-        },
+        { source: "/portal/:path*", destination: `${PORTAL_URL}/portal/:path*` },
         { source: "/edge", destination: `${EDGE_URL}/edge` },
         { source: "/edge/", destination: `${EDGE_URL}/edge/` },
-        {
-          source: "/edge/:path*",
-          destination: `${EDGE_URL}/edge/:path*`,
-        },
+        { source: "/edge/:path*", destination: `${EDGE_URL}/edge/:path*` },
       ],
     };
   },

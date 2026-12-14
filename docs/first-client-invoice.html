@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Invoice SS-2026-001 · SoulSort</title>
+    <style>
+      @page {
+        margin: 18mm;
+      }
+      body {
+        font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+        color: #0b0b0d;
+        max-width: 740px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+        line-height: 1.45;
+      }
+      h1 {
+        font-weight: 500;
+        font-size: 28px;
+        margin: 0 0 4px;
+      }
+      .muted {
+        color: #5c5852;
+        font-size: 13px;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        margin-top: 28px;
+      }
+      .box {
+        flex: 1;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 28px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 8px;
+        border-bottom: 1px solid #ddd6ce;
+        vertical-align: top;
+      }
+      th {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #5c5852;
+      }
+      .right {
+        text-align: right;
+      }
+      .totals {
+        width: 280px;
+        margin-left: auto;
+        margin-top: 16px;
+      }
+      .totals td {
+        border: 0;
+        padding: 4px 0;
+      }
+      .totals .grand td {
+        font-size: 18px;
+        padding-top: 10px;
+        border-top: 2px solid #0b0b0d;
+      }
+      .note {
+        margin-top: 28px;
+        padding: 14px 16px;
+        background: #f7f1ea;
+        font-size: 13px;
+      }
+      .fill {
+        border-bottom: 1px dotted #999;
+        min-width: 180px;
+        display: inline-block;
+      }
+      @media print {
+        body {
+          padding: 0;
+        }
+        .no-print {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p class="no-print muted">Open this file in a browser → Print → Save as PDF. Fill the dotted fields before sending.</p>
+
+    <h1>Invoice</h1>
+    <p class="muted">SoulSort · Sonja Sefrin · Amsterdam</p>
+
+    <div class="row">
+      <div class="box">
+        <p><strong>From</strong></p>
+        <p>
+          Sonja Sefrin<br />
+          SoulSort<br />
+          1057 CZ Amsterdam<br />
+          The Netherlands<br />
+          sielupractice@gmail.com<br />
+          KvK 42049281<br />
+          VAT NL005455917B63
+        </p>
+      </div>
+      <div class="box">
+        <p><strong>Bill to</strong></p>
+        <p>
+          <span class="fill">Client / company name</span><br />
+          <span class="fill">Contact person</span><br />
+          <span class="fill">Street + number</span><br />
+          <span class="fill">Postcode + city</span><br />
+          <span class="fill">Country</span><br />
+          <span class="fill">Company VAT no. (if any)</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="box">
+        <p><strong>Invoice number</strong><br />SS-2026-001</p>
+        <p><strong>Invoice date</strong><br /><span class="fill">DD Month 2026</span></p>
+        <p><strong>Delivery / service period</strong><br /><span class="fill">e.g. Jan-Mar 2026</span></p>
+      </div>
+      <div class="box">
+        <p><strong>Payment due</strong><br />14 days after invoice date</p>
+        <p><strong>Payment method</strong><br />Bank transfer</p>
+        <p>
+          <strong>IBAN</strong><br />
+          <span class="fill">NL00 BANK 0123 4567 89</span><br />
+          <span class="muted">Account name: Sonja Sefrin</span>
+        </p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th class="right">Qty</th>
+          <th class="right">Unit (excl. VAT)</th>
+          <th class="right">Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            Executive coaching package · 50-minute online sessions<br />
+            <span class="muted"
+              >Agreed rate €140 incl. VAT per session (introductory; standard list price €249 excl. VAT). Shown excl. VAT
+              below as required.</span
+            >
+          </td>
+          <td class="right">6</td>
+          <td class="right">€115.70</td>
+          <td class="right">€694.20</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="totals">
+      <tr>
+        <td>Subtotal excl. VAT</td>
+        <td class="right">€694.20</td>
+      </tr>
+      <tr>
+        <td>VAT 21%</td>
+        <td class="right">€145.80</td>
+      </tr>
+      <tr class="grand">
+        <td><strong>Total due (incl. VAT)</strong></td>
+        <td class="right"><strong>€840.00</strong></td>
+      </tr>
+    </table>
+
+    <div class="note">
+      <p>
+        <strong>Payment reference:</strong> SS-2026-001 · <span class="fill">client name</span>
+      </p>
+      <p style="margin-top: 8px">
+        Please pay the total within 14 days of the invoice date. Sessions are confirmed once payment (or a written PO) is
+        received, unless otherwise agreed in writing.
+      </p>
+    </div>
+
+    <p class="muted" style="margin-top: 28px">Thank you. Sonja Sefrin · SoulSort</p>
+  </body>
+</html>

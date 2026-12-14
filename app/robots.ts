@@ -1,24 +1,13 @@
 import type { MetadataRoute } from "next";
-
-const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://soulsortai.com";
+import { site } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: ["/", "/blog", "/privacy"],
-      disallow: [
-        "/login",
-        "/dashboard",
-        "/onboarding",
-        "/r/",
-        "/bmnl/",
-        "/analytics",
-        "/debug",
-        "/admin/",
-        "/api/",
-      ],
+      allow: ["/", "/workshops", "/executive-coaching", "/about", "/contact", "/privacy"],
+      disallow: ["/login", "/dashboard", "/onboarding", "/r/", "/bmnl/", "/analytics", "/debug", "/admin/", "/api/", "/blog", "/portal", "/edge"],
     },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${site.url}/sitemap.xml`,
   };
 }
