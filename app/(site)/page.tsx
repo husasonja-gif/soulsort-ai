@@ -6,6 +6,11 @@ import { coaching, euro, site, workshop } from "@/lib/site";
 export const metadata: Metadata = {
   description: site.tagline,
   alternates: { canonical: "/" },
+  openGraph: {
+    title: `${site.name} | Executive coaching and team workshops on power at work`,
+    description: site.tagline,
+    url: "/",
+  },
 };
 
 export default function HomePage() {

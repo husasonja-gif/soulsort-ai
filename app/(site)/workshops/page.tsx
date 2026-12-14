@@ -5,8 +5,13 @@ import { euro, mailto, site, workshop } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Team workshops on corporate power dynamics",
-  description: `A ${workshop.minutes}-minute live workshop for teams. Role-play everyday work conversations, then name the power positions you were already playing.`,
+  description: `A ${workshop.minutes}-minute live workshop for teams in Amsterdam. Spot power dynamics, practise boundaries and desires, and leave with language for what was already happening.`,
   alternates: { canonical: "/workshops" },
+  openGraph: {
+    title: "Team workshops on corporate power dynamics",
+    description: `A ${workshop.minutes}-minute live workshop for teams in Amsterdam. Spot power dynamics, practise boundaries and desires, and leave with language for what was already happening.`,
+    url: "/workshops",
+  },
 };
 
 const beats = [
@@ -51,8 +56,7 @@ export default function WorkshopsPage() {
             You know politics. Do you know power?
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-bone/80">
-            Corporate life runs on unspoken power exchanges. This workshop makes them felt, then names them, so your team
-            has language for what was already happening.
+            Corporate life runs on unspoken power exchanges. What happens when power is laid bare?
           </p>
         </div>
       </section>
@@ -61,17 +65,18 @@ export default function WorkshopsPage() {
         <div className="grid gap-12 md:grid-cols-[1fr_1.1fr]">
           <div>
             <Eyebrow>What you get</Eyebrow>
-            <h2 className="mt-4 text-4xl">A live storyline</h2>
+            <h2 className="mt-4 text-4xl">Welcome to the circle</h2>
           </div>
           <div className="space-y-5 text-lg leading-relaxed text-ink/85">
             <p>
-              Participants practise conversations they already have at work: stepping up, saying no, negotiating a
-              promotion, absorbing pressure. Tone is assigned in advance, so the room feels how power-distance changes the
-              same request.
+              This is an exploration of where we carry power and where we do not - in relation to our teams, leaders and
+              company cultures. Demystify it. Pragmatically learn to spot a power dynamic, how it can shift, when it gets
+              into imbalance, and how everybody responds.
             </p>
             <p>
-              The method stays with me. What your team leaves with is language for the dynamics, sharper self-advocacy, and
-              a shared map of the positions people slip into under stress.
+              Get comfortable. Practice ways to voice your boundaries, desires, and comebacks and get immediate feedback
+              on how it lands. Accept where you are powerless. You can&apos;t win every battle, but you can start to enjoy
+              the game. Learn ways to top from the bottom, self-soothe and even enjoy the setbacks.
             </p>
           </div>
         </div>
@@ -97,13 +102,9 @@ export default function WorkshopsPage() {
             <Eyebrow>Investment</Eyebrow>
             <h2 className="mt-4 text-4xl">From {euro(workshop.priceFrom)} excl. VAT</h2>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/85">
-              {workshop.minutes} minutes, up to {workshop.maxParticipants} participants, on-site in Amsterdam or online.
-              Includes a short intake, facilitation, and a written summary of themes the room surfaced. Travel outside
-              Amsterdam is quoted separately.
-            </p>
-            <p className="mt-4 text-sm leading-relaxed text-ink/65">
-              Amsterdam market reference for a half-day in-company leadership workshop typically starts around €995 to
-              €1,400 excl. VAT. This session is shorter and denser; the rate reflects that.
+              {workshop.minutes} minutes, up to {workshop.maxParticipants} participants, on-site in Amsterdam. Includes a
+              short intake, facilitation, and a written summary of surfaced themes. Travel outside Amsterdam is quoted
+              separately.
             </p>
           </div>
           <div className="border border-ink/15 bg-paper p-7">

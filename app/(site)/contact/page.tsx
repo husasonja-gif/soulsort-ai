@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: "Contact",
   description: `Contact ${site.founder} at SoulSort for executive coaching or a team workshop on corporate power dynamics.`,
   alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact SoulSort",
+    description: `Contact ${site.founder} at SoulSort for executive coaching or a team workshop on corporate power dynamics.`,
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {
@@ -13,7 +18,7 @@ export default function ContactPage() {
     <>
       <Section tone="ink" className="md:py-32">
         <Eyebrow light>Contact</Eyebrow>
-        <h1 className="mt-5 max-w-3xl text-5xl sm:text-6xl">Say what you want.</h1>
+        <h1 className="mt-5 max-w-3xl text-5xl sm:text-6xl">Get in touch.</h1>
         <p className="mt-7 max-w-xl text-lg leading-relaxed text-bone/80">
           Workshops, coaching packages, or a short note about your leadership question. I reply within a few working days.
         </p>
@@ -40,12 +45,17 @@ export default function ContactPage() {
           <div className="border border-ink/10 bg-paper p-8">
             <Eyebrow>Practical</Eyebrow>
             <ul className="mt-6 space-y-3 text-sm leading-relaxed text-ink/80">
-              <li>{site.city}, the Netherlands · online worldwide</li>
+              <li>{site.city}, the Netherlands · coaching online worldwide</li>
               <li>KvK {site.kvk}</li>
               <li>VAT {site.vat}</li>
               <li>
-                Calendar for coaching sessions:{" "}
-                <a href={site.bookingUrl} className="underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+                Free 30-minute consultation:{" "}
+                <a
+                  href={site.introBookingUrl}
+                  className="underline underline-offset-2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   book online
                 </a>
               </li>

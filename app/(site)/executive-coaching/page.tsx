@@ -4,24 +4,28 @@ import { coaching, euro, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "1:1 executive coaching",
-  description: `A ${coaching.sessions}-session executive coaching package with ${site.founder}. Confidential sessions on power, desire and the self behind the title.`,
+  description: `A ${coaching.sessions}-session executive coaching package with ${site.founder}. Confidential sessions on power, desire and the self behind the title. Start with a free 30-minute consultation.`,
   alternates: { canonical: "/executive-coaching" },
+  openGraph: {
+    title: "1:1 executive coaching",
+    description: `A ${coaching.sessions}-session executive coaching package with ${site.founder}. Start with a free 30-minute consultation to check the fit.`,
+    url: "/executive-coaching",
+  },
 };
 
 const packageTotal = coaching.sessions * coaching.pricePerSession;
 
 const youGet = [
   "Confidential 1:1 sessions online",
-  "Goal sharpening and concrete next moves",
-  "A clear read on the power dynamics you are in",
-  "Space to say what the suit does not allow",
-  "No conflicting commercial interests in your outcomes",
+  "Find your authentic way to lead beyond the stereotypical molds",
+  "Explore your relationship with power: what it gives & takes from you",
+  "No more masks - a safe space to say it how it is",
 ];
 
 const notThis = [
   "Directive consulting belongs with an advisor.",
   "If you need clinical mental healthcare, I will say so and point you elsewhere.",
-  "There is no free discovery track. We start with the package.",
+  "We start with a free 30-minute consultation to check the fit. If we both want to continue, we agree, then commit to the package.",
 ];
 
 export default function ExecutiveCoachingPage() {
@@ -72,8 +76,8 @@ export default function ExecutiveCoachingPage() {
           {[
             {
               n: "01",
-              title: "Book",
-              body: `Choose a first session in the calendar. ${coaching.minutes} minutes online. Bring the leadership question you keep returning to.`,
+              title: "Free consultation",
+              body: "A free 30-minute call to check the fit. Bring the leadership question you keep returning to. No commitment yet.",
             },
             {
               n: "02",
@@ -111,12 +115,12 @@ export default function ExecutiveCoachingPage() {
             </p>
           </div>
           <div className="border border-ink/15 bg-paper p-8 text-center">
-            <p className="font-display text-3xl">Book session one</p>
+            <p className="font-display text-3xl">Book a free consultation</p>
             <p className="mt-3 text-sm leading-relaxed text-ink/70">
-              Opens the calendar for a {coaching.minutes}-minute online session with {site.founder}.
+              Opens the calendar for a free 30-minute fit check with {site.founder}.
             </p>
             <div className="mt-7">
-              <ButtonLink href={site.bookingUrl} tone="oxblood" external>
+              <ButtonLink href={site.introBookingUrl} tone="oxblood" external>
                 Open calendar
               </ButtonLink>
             </div>

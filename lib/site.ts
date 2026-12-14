@@ -11,7 +11,8 @@ export const site = {
   postalCode: "1057 CZ",
   kvk: "42049281",
   vat: "NL005455917B63",
-  // Direct link to the calendar event, so visitors are not routed through another website.
+  // Free 30-minute fit check; paid package sessions use bookingUrl.
+  introBookingUrl: "https://cal.com/sonja-sefrin/30-min-intro-meeting",
   bookingUrl: "https://cal.com/sonja-sefrin/counselling-session",
   essayUrl: "https://substack.com/home/post/p-225383321",
 } as const;

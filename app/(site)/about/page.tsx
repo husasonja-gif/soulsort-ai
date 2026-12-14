@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   title: `About ${site.founder}`,
   description: `${site.founder} is a trained psychologist (MA Psychology) and Founder & CEO of SoulSort, specialising in corporate power dynamics for leaders and teams.`,
   alternates: { canonical: "/about" },
+  openGraph: {
+    title: `About ${site.founder}`,
+    description: `${site.founder} is a trained psychologist (MA Psychology) and Founder & CEO of SoulSort, specialising in corporate power dynamics for leaders and teams.`,
+    url: "/about",
+  },
 };
 
 export default function AboutPage() {
@@ -60,8 +65,8 @@ export default function AboutPage() {
               next move.
             </p>
             <p>
-              Sessions stay pragmatic. Little jargon. Clearer language for what you want, what you refuse to carry, and
-              how to say it without losing the room.
+              Sessions stay pragmatic. Little jargon. Clearer language for what you want, what you refuse, and how to make
+              it land with others in a way that advances your goals.
             </p>
           </div>
           <div className="mt-10 flex flex-wrap gap-3">

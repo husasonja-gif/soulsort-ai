@@ -26,7 +26,7 @@ const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"] });
 
 const title = `${site.name} | Executive coaching and team workshops on power at work`;
 const description =
-  "Executive coaching and team workshops on corporate power dynamics, by Sonja Sefrin (MA Psychology). For leaders and teams in Amsterdam and online.";
+  "Executive coaching and team workshops on corporate power dynamics, by Sonja Sefrin (MA Psychology). For leaders and teams in Amsterdam.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -35,6 +35,17 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description,
+  applicationName: site.name,
+  authors: [{ name: site.founder }],
+  creator: site.founder,
+  keywords: [
+    "executive coaching",
+    "corporate power dynamics",
+    "leadership workshops",
+    "Amsterdam",
+    "Sonja Sefrin",
+    "SoulSort",
+  ],
   alternates: {
     canonical: "/",
   },
@@ -47,7 +58,7 @@ export const metadata: Metadata = {
     locale: "en_GB",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
   },
