@@ -14,29 +14,6 @@ export const metadata: Metadata = {
   },
 };
 
-const beats = [
-  {
-    n: "01",
-    title: "Circle and curiosity",
-    body: "The room sits in a circle. A spinner lands in the middle. The mood shifts from meeting mode into searching, playful attention.",
-  },
-  {
-    n: "02",
-    title: "Roles with strict rules",
-    body: "Pairs step into everyday work scenarios. One person chooses desire or rejection. The other receives a private brief that sets the scenario and the tone of delivery.",
-  },
-  {
-    n: "03",
-    title: "Live conversations",
-    body: "The exchange happens in front of the group: a request for a new task, a yes-and counter-proposal, a clean no. Some rounds feel amicable. Others heat up. That is the point.",
-  },
-  {
-    n: "04",
-    title: "The reveal",
-    body: "The tones are renamed as power positions. What felt like personality suddenly looks like structure. The aha lands, then the room reflects and closes with feedback cards.",
-  },
-];
-
 export default function WorkshopsPage() {
   return (
     <>
@@ -67,33 +44,33 @@ export default function WorkshopsPage() {
             <Eyebrow>What you get</Eyebrow>
             <h2 className="mt-4 text-4xl">Welcome to the circle</h2>
           </div>
-          <div className="space-y-5 text-lg leading-relaxed text-ink/85">
+          <div className="space-y-8 text-lg leading-relaxed text-ink/85">
             <p>
               This is an exploration of where we carry power and where we do not - in relation to our teams, leaders and
-              company cultures. Demystify it. Pragmatically learn to spot a power dynamic, how it can shift, when it gets
-              into imbalance, and how everybody responds.
+              company cultures.
             </p>
-            <p>
-              Get comfortable. Practice ways to voice your boundaries, desires, and comebacks and get immediate feedback
-              on how it lands. Accept where you are powerless. You can&apos;t win every battle, but you can start to enjoy
-              the game. Learn ways to top from the bottom, self-soothe and even enjoy the setbacks.
-            </p>
+            <div>
+              <h3 className="font-display text-2xl text-ink">Demystify it.</h3>
+              <p className="mt-3">
+                Pragmatically learn to spot a power dynamic, how it can shift, when it gets into imbalance, and how
+                everybody responds.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl text-ink">Get comfortable.</h3>
+              <p className="mt-3">
+                Practice ways to voice your boundaries, desires, and comebacks and get immediate feedback on how it lands.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl text-ink">Accept where you are powerless.</h3>
+              <p className="mt-3">
+                You can&apos;t win every battle, but you can start to enjoy the game. Learn ways to top from the bottom,
+                self-soothe and even enjoy the setbacks.
+              </p>
+            </div>
           </div>
         </div>
-      </Section>
-
-      <Section tone="paper" className="border-t border-ink/10">
-        <Eyebrow>How the session moves</Eyebrow>
-        <h2 className="mt-4 text-4xl">Ninety minutes. Four beats.</h2>
-        <ol className="mt-12 grid gap-6 sm:grid-cols-2">
-          {beats.map((b) => (
-            <li key={b.n} className="border border-ink/10 bg-bone p-7">
-              <span className="text-[11px] font-semibold tracking-[0.28em] text-oxblood">{b.n}</span>
-              <h3 className="mt-3 text-2xl">{b.title}</h3>
-              <p className="mt-3 text-ink/80 leading-relaxed">{b.body}</p>
-            </li>
-          ))}
-        </ol>
       </Section>
 
       <Section tone="blush">
