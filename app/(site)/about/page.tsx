@@ -30,9 +30,6 @@ export default function AboutPage() {
           <PortraitFrame
             src="/images/sonja-sefrin-about.jpg"
             alt={`${site.founder} portrait`}
-            caption={site.founder}
-            quote="Corporate cool. Emotional heat."
-            graded
             priority
             sizes="(min-width: 768px) 340px, 80vw"
           />
