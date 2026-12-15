@@ -60,7 +60,6 @@ export default function HomePage() {
           <div>
             <Eyebrow>Meet the founder</Eyebrow>
             <h2 className="mt-4 text-4xl sm:text-5xl">{site.founder}</h2>
-            <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-stone">{site.role}</p>
             <div className="mt-7 space-y-5 text-lg leading-relaxed text-ink/85">
               <p>
                 Sonja Sefrin is a trained psychologist (MA Psychology) with a decade of experience in some of the most
@@ -124,9 +123,6 @@ export default function HomePage() {
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <ButtonLink href="/contact" tone="oxblood">
               Contact Sonja
-            </ButtonLink>
-            <ButtonLink href={`mailto:${site.email}`} tone="outline">
-              {site.email}
             </ButtonLink>
           </div>
         </div>

@@ -4,7 +4,6 @@ export const site = {
   name: "SoulSort",
   url: (process.env.NEXT_PUBLIC_APP_URL || "https://soulsortai.com").trim().replace(/\/+$/, ""),
   founder: "Sonja Sefrin",
-  role: "Founder & CEO of SoulSort",
   tagline: "Executive coaching and team workshops on corporate power dynamics.",
   email: "sielupractice@gmail.com",
   city: "Amsterdam",

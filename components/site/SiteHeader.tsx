@@ -34,12 +34,6 @@ export function SiteHeader() {
               </Link>
             );
           })}
-          <Link
-            href="/contact"
-            className="inline-flex min-h-10 items-center border border-bone/40 px-5 text-[11px] font-semibold uppercase tracking-[0.2em] text-bone transition-colors hover:border-bone hover:bg-bone hover:text-ink"
-          >
-            Enquire
-          </Link>
         </nav>
 
         <button

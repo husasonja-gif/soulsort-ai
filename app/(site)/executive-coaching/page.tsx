@@ -39,6 +39,14 @@ export default function ExecutiveCoachingPage() {
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-bone/80">
           Coaching gives you structure to examine power, desire and leadership as practice, off the stage of performance.
         </p>
+        <div className="mt-10 max-w-2xl border-t border-bone/15 pt-8">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-bone/55">My clients are often</p>
+          <ul className="mt-5 space-y-3 text-lg leading-relaxed text-bone/85">
+            <li>Those with discerning tastes who value privacy, attunement and excellence</li>
+            <li>Professionals who hunger for authentic presence</li>
+            <li>Creatives, entrepreneurs and trailblazers</li>
+          </ul>
+        </div>
       </Section>
 
       <Section tone="bone">
@@ -102,7 +110,7 @@ export default function ExecutiveCoachingPage() {
       <Section tone="blush">
         <div className="grid gap-10 md:grid-cols-[1.1fr_0.9fr] md:items-center">
           <div>
-            <Eyebrow>Investment</Eyebrow>
+            <Eyebrow>Price</Eyebrow>
             <h2 className="mt-4 text-4xl">
               {coaching.sessions} × {euro(coaching.pricePerSession)}
             </h2>

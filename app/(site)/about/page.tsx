@@ -5,11 +5,11 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `About ${site.founder}`,
-  description: `${site.founder} is a trained psychologist (MA Psychology) and Founder & CEO of SoulSort, specialising in corporate power dynamics for leaders and teams.`,
+  description: `${site.founder} is a trained psychologist (MA Psychology), specialising in corporate power dynamics for leaders and teams.`,
   alternates: { canonical: "/about" },
   openGraph: {
     title: `About ${site.founder}`,
-    description: `${site.founder} is a trained psychologist (MA Psychology) and Founder & CEO of SoulSort, specialising in corporate power dynamics for leaders and teams.`,
+    description: `${site.founder} is a trained psychologist (MA Psychology), specialising in corporate power dynamics for leaders and teams.`,
     url: "/about",
   },
 };
@@ -20,7 +20,6 @@ export default function AboutPage() {
       <Section tone="ink" className="md:py-32">
         <Eyebrow light>About</Eyebrow>
         <h1 className="mt-5 max-w-4xl text-5xl leading-[1.02] sm:text-6xl">{site.founder}</h1>
-        <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.28em] text-bone/55">{site.role}</p>
       </Section>
 
       <Section tone="blush">
@@ -42,7 +41,7 @@ export default function AboutPage() {
               with emotional heat, the overt with the subconscious.
             </p>
             <p>
-              She is the Founder and CEO of SoulSort, where she specialises in corporate power dynamics. She works with
+              She specialises in corporate power dynamics. She works with
               leaders and teams who want to reclaim their power, state their professional desires clearly, air out stale
               dynamics, and find a way back to harmony and acceptance.
             </p>

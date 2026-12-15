@@ -76,7 +76,7 @@ export default function WorkshopsPage() {
       <Section tone="blush">
         <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <div>
-            <Eyebrow>Investment</Eyebrow>
+            <Eyebrow>Price</Eyebrow>
             <h2 className="mt-4 text-4xl">From {euro(workshop.priceFrom)} excl. VAT</h2>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/85">
               {workshop.minutes} minutes, up to {workshop.maxParticipants} participants, on-site in Amsterdam. Includes a
