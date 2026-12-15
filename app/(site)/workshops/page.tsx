@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { FadeIn } from "@/components/site/FadeIn";
 import { ButtonLink, Eyebrow, Section } from "@/components/site/ui";
 import { euro, mailto, site, workshop } from "@/lib/site";
 
@@ -28,12 +29,15 @@ export default function WorkshopsPage() {
         />
         <div className="absolute inset-0 bg-ink/70" />
         <div className="relative mx-auto max-w-5xl px-5 py-28 sm:px-8 md:py-36">
-          <Eyebrow light>Team workshops</Eyebrow>
-          <h1 className="mt-5 max-w-3xl text-5xl leading-[1.02] sm:text-6xl md:text-7xl">
-            You know politics. Do you know power?
-          </h1>
+          <FadeIn>
+            <Eyebrow light>Team workshops</Eyebrow>
+            <h1 className="mt-5 max-w-3xl text-5xl leading-[1.02] sm:text-6xl md:text-7xl">
+              You know politics. Do you know power?
+            </h1>
+          </FadeIn>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-bone/80">
-            Corporate life runs on unspoken power exchanges. What happens when power is laid bare?
+            Corporate life runs on unspoken power exchanges. What happens when power is{" "}
+            <em className="accent-italic">laid bare</em>?
           </p>
         </div>
       </section>
@@ -41,8 +45,10 @@ export default function WorkshopsPage() {
       <Section tone="bone">
         <div className="grid gap-12 md:grid-cols-[1fr_1.1fr]">
           <div>
-            <Eyebrow>What you get</Eyebrow>
-            <h2 className="mt-4 text-4xl">Welcome to the circle</h2>
+            <FadeIn>
+              <Eyebrow>What you get</Eyebrow>
+              <h2 className="mt-4 text-4xl">Welcome to the circle</h2>
+            </FadeIn>
           </div>
           <div className="space-y-8 text-lg leading-relaxed text-ink/85">
             <p>
@@ -76,8 +82,13 @@ export default function WorkshopsPage() {
       <Section tone="blush">
         <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <div>
-            <Eyebrow>Price</Eyebrow>
-            <h2 className="mt-4 text-4xl">From {euro(workshop.priceFrom)} excl. VAT</h2>
+            <FadeIn>
+              <Eyebrow>Price</Eyebrow>
+              <h2 className="mt-4 text-4xl">From {euro(workshop.priceFrom)} excl. VAT</h2>
+            </FadeIn>
+            <p className="mt-3 font-display text-lg italic text-ink/70">
+              Limited to {workshop.maxParticipants} in the room.
+            </p>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/85">
               {workshop.minutes} minutes, up to {workshop.maxParticipants} participants, on-site in Amsterdam. Includes a
               short intake, facilitation, and a written summary of surfaced themes. Travel outside Amsterdam is quoted
@@ -93,7 +104,7 @@ export default function WorkshopsPage() {
             </ul>
             <div className="mt-7">
               <ButtonLink href={mailto("Workshop enquiry")} tone="ink">
-                Request a date
+                Request a conversation
               </ButtonLink>
             </div>
           </div>
@@ -102,13 +113,15 @@ export default function WorkshopsPage() {
 
       <Section tone="ink">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-4xl">Bring the room into the conversation.</h2>
+          <FadeIn>
+            <h2 className="text-4xl">Bring the room into the conversation.</h2>
+          </FadeIn>
           <p className="mt-5 text-bone/75 leading-relaxed">
             Email {site.email} with team size, location and what you want people to leave able to say out loud.
           </p>
           <div className="mt-8">
             <ButtonLink href="/contact" tone="paper">
-              Contact
+              Contact Sonja
             </ButtonLink>
           </div>
         </div>

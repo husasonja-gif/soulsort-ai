@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FadeIn } from "@/components/site/FadeIn";
 import { ButtonLink, Eyebrow, Section } from "@/components/site/ui";
 import { site } from "@/lib/site";
 
@@ -17,8 +18,13 @@ export default function ContactPage() {
   return (
     <>
       <Section tone="ink" className="md:py-32">
-        <Eyebrow light>Contact</Eyebrow>
-        <h1 className="mt-5 max-w-3xl text-5xl sm:text-6xl">Get in touch.</h1>
+        <FadeIn>
+          <Eyebrow light>Contact</Eyebrow>
+          <h1 className="mt-5 max-w-3xl text-5xl sm:text-6xl">Get in touch.</h1>
+        </FadeIn>
+        <p className="mt-4 max-w-xl font-display text-xl italic leading-snug text-bone/70">
+          Discretion is part of the work.
+        </p>
         <p className="mt-7 max-w-xl text-lg leading-relaxed text-bone/80">
           Workshops, coaching packages, or a short note about your leadership question. I reply within a few working days.
         </p>

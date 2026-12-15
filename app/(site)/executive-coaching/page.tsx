@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FadeIn } from "@/components/site/FadeIn";
 import { ButtonLink, Eyebrow, Section } from "@/components/site/ui";
 import { coaching, euro, site } from "@/lib/site";
 
@@ -32,12 +33,15 @@ export default function ExecutiveCoachingPage() {
   return (
     <>
       <Section tone="ink" className="md:py-32">
-        <Eyebrow light>1:1 executive coaching</Eyebrow>
-        <h1 className="mt-5 max-w-4xl text-5xl leading-[1.02] sm:text-6xl md:text-7xl">
-          You are successful, ambitious, self-made. But what happens when you take the suit off?
-        </h1>
+        <FadeIn>
+          <Eyebrow light>1:1 executive coaching</Eyebrow>
+          <h1 className="mt-5 max-w-4xl text-5xl leading-[1.02] sm:text-6xl md:text-7xl">
+            You are successful, ambitious, self-made. But what happens when you take the suit off?
+          </h1>
+        </FadeIn>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-bone/80">
-          Coaching gives you structure to examine power, desire and leadership as practice, off the stage of performance.
+          Coaching gives you structure to examine power, <em className="accent-italic">desire</em> and leadership as
+          practice, off the stage of performance.
         </p>
         <div className="mt-10 max-w-2xl border-t border-bone/15 pt-8">
           <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-bone/55">My clients are often</p>
@@ -52,8 +56,10 @@ export default function ExecutiveCoachingPage() {
       <Section tone="bone">
         <div className="grid gap-12 md:grid-cols-2">
           <div>
-            <Eyebrow>What you get</Eyebrow>
-            <h2 className="mt-4 text-4xl">The package</h2>
+            <FadeIn>
+              <Eyebrow>What you get</Eyebrow>
+              <h2 className="mt-4 text-4xl">The package</h2>
+            </FadeIn>
             <ul className="mt-8 space-y-3">
               {youGet.map((item) => (
                 <li key={item} className="flex gap-3 text-lg leading-relaxed text-ink/85">
@@ -64,8 +70,10 @@ export default function ExecutiveCoachingPage() {
             </ul>
           </div>
           <div>
-            <Eyebrow>What this is not</Eyebrow>
-            <h2 className="mt-4 text-4xl">Clear edges</h2>
+            <FadeIn>
+              <Eyebrow>What this is not</Eyebrow>
+              <h2 className="mt-4 text-4xl">Clear edges</h2>
+            </FadeIn>
             <ul className="mt-8 space-y-4">
               {notThis.map((item) => (
                 <li key={item} className="border-l-2 border-ink/15 pl-5 text-lg leading-relaxed text-ink/80">
@@ -78,8 +86,10 @@ export default function ExecutiveCoachingPage() {
       </Section>
 
       <Section tone="paper" className="border-t border-ink/10">
-        <Eyebrow>How we begin</Eyebrow>
-        <h2 className="mt-4 text-4xl">Three steps</h2>
+        <FadeIn>
+          <Eyebrow>How we begin</Eyebrow>
+          <h2 className="mt-4 text-4xl">Three steps</h2>
+        </FadeIn>
         <ol className="mt-12 grid gap-6 md:grid-cols-3">
           {[
             {
@@ -110,26 +120,29 @@ export default function ExecutiveCoachingPage() {
       <Section tone="blush">
         <div className="grid gap-10 md:grid-cols-[1.1fr_0.9fr] md:items-center">
           <div>
-            <Eyebrow>Price</Eyebrow>
-            <h2 className="mt-4 text-4xl">
-              {coaching.sessions} × {euro(coaching.pricePerSession)}
-            </h2>
+            <FadeIn>
+              <Eyebrow>Price</Eyebrow>
+              <h2 className="mt-4 text-4xl">
+                {coaching.sessions} × {euro(coaching.pricePerSession)}
+              </h2>
+            </FadeIn>
             <p className="mt-2 text-sm uppercase tracking-[0.18em] text-stone">
               {euro(packageTotal)} excl. VAT · {coaching.minutes} min each
             </p>
+            <p className="mt-3 font-display text-lg italic text-ink/70">Six sessions. One thread.</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink/85">
               Sessions are online. Invoices can go to you personally or to your company training budget. Payment by bank
               transfer.
             </p>
           </div>
           <div className="border border-ink/15 bg-paper p-8 text-center">
-            <p className="font-display text-3xl">Book a free consultation</p>
+            <p className="font-display text-3xl">Begin with a conversation</p>
             <p className="mt-3 text-sm leading-relaxed text-ink/70">
-              Opens the calendar for a free 30-minute fit check with {site.founder}.
+              A free 30-minute fit check with {site.founder}.
             </p>
             <div className="mt-7">
               <ButtonLink href={site.introBookingUrl} tone="oxblood" external>
-                Open calendar
+                Request a conversation
               </ButtonLink>
             </div>
             <p className="mt-5 text-xs text-ink/55">

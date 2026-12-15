@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { FadeIn } from "@/components/site/FadeIn";
+import { PortraitFrame } from "@/components/site/PortraitFrame";
 import { ButtonLink, Eyebrow, Section } from "@/components/site/ui";
 import { site } from "@/lib/site";
 
@@ -18,32 +19,33 @@ export default function AboutPage() {
   return (
     <>
       <Section tone="ink" className="md:py-32">
-        <Eyebrow light>About</Eyebrow>
-        <h1 className="mt-5 max-w-4xl text-5xl leading-[1.02] sm:text-6xl">{site.founder}</h1>
+        <FadeIn>
+          <Eyebrow light>About</Eyebrow>
+          <h1 className="mt-5 max-w-4xl text-5xl leading-[1.02] sm:text-6xl">{site.founder}</h1>
+        </FadeIn>
       </Section>
 
       <Section tone="blush">
-        <div className="grid items-start gap-12 md:grid-cols-[0.85fr_1.15fr]">
-          <div className="relative mx-auto aspect-[3/4] w-full max-w-sm overflow-hidden md:mx-0">
-            <Image
-              src="/images/sonja-sefrin-portrait.jpg"
-              alt={`${site.founder} portrait`}
-              fill
-              className="object-cover object-[center_20%]"
-              sizes="(min-width: 768px) 340px, 80vw"
-              priority
-            />
-          </div>
-          <article className="space-y-6 text-lg leading-relaxed text-ink/90">
+        <div className="grid items-start gap-14 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
+          <PortraitFrame
+            src="/images/sonja-sefrin-about.jpg"
+            alt={`${site.founder} portrait`}
+            caption={site.founder}
+            quote="Corporate cool. Emotional heat."
+            graded
+            priority
+            sizes="(min-width: 768px) 340px, 80vw"
+          />
+          <article className="space-y-6 pt-2 text-lg leading-relaxed text-ink/90 md:pt-6">
             <p>
               Sonja Sefrin is a trained psychologist (MA Psychology) with a decade of experience in some of the most
               powerful financial institutions in the world. Her coaching mixes theory with no-bullshit, corporate cool
               with emotional heat, the overt with the subconscious.
             </p>
             <p>
-              She specialises in corporate power dynamics. She works with
-              leaders and teams who want to reclaim their power, state their professional desires clearly, air out stale
-              dynamics, and find a way back to harmony and acceptance.
+              She specialises in corporate power dynamics. She works with leaders and teams who want to reclaim their
+              power, state their professional desires clearly, air out stale dynamics, and find a way back to harmony and
+              acceptance.
             </p>
             <p>
               Her methods are novel, surprising and unusual. A workshop with her feels like a storyline: actors, roles,
@@ -55,8 +57,10 @@ export default function AboutPage() {
 
       <Section tone="paper">
         <div className="mx-auto max-w-3xl">
-          <Eyebrow>How she works</Eyebrow>
-          <h2 className="mt-4 text-4xl">Corporate cool. Emotional heat.</h2>
+          <FadeIn>
+            <Eyebrow>How she works</Eyebrow>
+            <h2 className="mt-4 text-4xl">Corporate cool. Emotional heat.</h2>
+          </FadeIn>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-ink/85">
             <p>
               Years inside large institutions taught her how power moves through meetings, promotions, silence and tone.
@@ -70,7 +74,7 @@ export default function AboutPage() {
           </div>
           <div className="mt-10 flex flex-wrap gap-3">
             <ButtonLink href="/executive-coaching" tone="ink">
-              Executive coaching
+              Begin
             </ButtonLink>
             <ButtonLink href="/workshops" tone="outline">
               Workshops
